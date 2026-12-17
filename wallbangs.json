@@ -387,5 +387,16 @@
       "pos1": { "x": 176.03, "y": -217.63, "z": -151.97 },
       "pos2": { "x": -1162.57, "y": -691.13, "z": -167.97 }
     }
+  },
+  "de_dust2": {
+    "CTSpawntoBombsite": {
+      "name": "CT Spawn - Bombsite",
+      "needDuckPeek": false,
+      "minDMG": 15,
+      "oneway": "",
+      "gun": "ssg08",
+      "pos1": { "x": 371.44, "y": 2271.44, "z": -125.85 },
+      "pos2": { "x": 717.17, "y": 2595.13, "z": 94.31 }
+    }
   }
 }
