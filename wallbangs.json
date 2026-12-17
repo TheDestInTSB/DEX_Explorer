@@ -451,6 +451,60 @@
       "gun": "r8",
       "pos1": { "x": -533.40, "y": 2335.25, "z": -110.09 },
       "pos2": { "x": 273.03, "y": 1761.32, "z": 94.39 }
+    },
+    "BombsitetoCTSpawn": {
+      "name": "Bombsite - CT Spawn",
+      "needDuckPeek": true,
+      "minDMG": 10,
+      "oneway": "pos1",
+      "gun": "r8",
+      "pos1": { "x": 852.96, "y": 2416.46, "z": 127.03 },
+      "pos2": { "x": 440.79, "y": 2426.58, "z": -119.74 }
+    },
+    "LongtoCTSpawn": {
+      "name": "Long - CT Spawn",
+      "needDuckPeek": false,
+      "minDMG": 10,
+      "oneway": "",
+      "gun": "ssg08",
+      "pos1": { "x": 1357.49, "y": 1255.48, "z": -8.96 },
+      "pos2": { "x": 169.43, "y": 2400.06, "z": -120.50 }
+    },
+    "BoxtoTopMiddle": {
+      "name": "Box - Top Middle",
+      "needDuckPeek": false,
+      "minDMG": 20,
+      "oneway": "pos1",
+      "gun": "awp",
+      "pos1": { "x": 710.08, "y": 431.55, "z": 0.63 },
+      "pos2": { "x": -701.60, "y": 483.01, "z": 18.95 }
+    },
+    "BoxtoTopMiddle": {
+      "name": "Box - Top Middle",
+      "needDuckPeek": false,
+      "minDMG": 25,
+      "oneway": "pos1",
+      "gun": "r8",
+      "pos1": { "x": 584.06, "y": 258.85, "z": 0.67 },
+      "pos2": { "x": -117.34, "y": 491.74, "z": -0.16 }
+    },
+    "MiddletoLower": {
+      "name": "Middle - Lower",
+      "needDuckPeek": false,
+      "minDMG": 35,
+      "oneway": "",
+      "gun": "r8",
+      "pos1": { "x": -342, "y": 1597.77, "z": -126.73 },
+      "pos2": { "x": -1125.96, "y": 1277.5, "z": -109.72 }
+    },
+    "MiddletoCTMiddle": {
+      "name": "Middle - CT Middle",
+      "needDuckPeek": false,
+      "minDMG": 30,
+      "oneway": "",
+      "gun": "awp",
+      "pos1": { "x": -572.25, "y": 1822.64, "z": -118.72 },
+      "pos2": { "x": -829.64, "y": 2305.14, "z": -91.20 }
     }
   }
 }
