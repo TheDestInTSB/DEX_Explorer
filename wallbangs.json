@@ -397,6 +397,24 @@
       "gun": "ssg08",
       "pos1": { "x": 371.44, "y": 2271.44, "z": -125.85 },
       "pos2": { "x": 717.17, "y": 2595.13, "z": 94.31 }
-    }
+    },
+    "CTSpawntoShort": {
+      "name": "CT Spawn - Short",
+      "needDuckPeek": false,
+      "minDMG": 15,
+      "oneway": "",
+      "gun": "ssg08",
+      "pos1": { "x": 130.07, "y": 2311.72, "z": -116.82 },
+      "pos2": { "x": 321.08, "y": 1874.36, "z": 97.15 }
+    },
+    "CTSpawntoBombsite1": {
+      "name": "CT Spawn - Bombsite",
+      "needDuckPeek": false,
+      "minDMG": 15,
+      "oneway": "",
+      "gun": "ssg08",
+      "pos1": { "x": 130.07, "y": 2311.72, "z": -116.82 },
+      "pos2": { "x": 707.5, "y": 2576.68, "z": 94.57 }
+    },
   }
 }
