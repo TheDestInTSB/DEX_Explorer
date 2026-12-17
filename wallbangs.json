@@ -428,10 +428,10 @@
     "ARamptoCTSpawn": {
       "name": "A Ramp - CT Spawn",
       "needDuckPeek": false,
-      "minDMG": 15,
+      "minDMG": 30,
       "oneway": "pos1",
       "gun": "r8",
-      "pos1": { "x": 1473.02, "y": 2510.25, "z": 50.28 },
+      "pos1": { "x": 1442.62, "y": 2507.18, "z": 50.92 },
       "pos2": { "x": 374.15, "y": 2430.03, "z": -119.97 }
     },
     "CTMiddletoShort": {
