@@ -425,10 +425,10 @@
       "pos1": { "x": 1174.74, "y": 2279.04, "z": 9 },
       "pos2": { "x": 1329.03, "y": 2400.13, "z": 40.54 }
     },
-    "CTSpawntoARamp": {
+    "ARamptoCTSpawn": {
       "name": "A Ramp - CT Spawn",
       "needDuckPeek": true,
-      "minDMG": 30,
+      "minDMG": 100,
       "oneway": "",
       "gun": "ssg08",
       "pos1": { "x": 1579.69, "y": 2561.37, "z": 70.53 },
