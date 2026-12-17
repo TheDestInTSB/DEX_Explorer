@@ -425,14 +425,23 @@
       "pos1": { "x": 1174.74, "y": 2279.04, "z": 9 },
       "pos2": { "x": 1329.03, "y": 2400.13, "z": 40.54 }
     },
-    "ARamptoCTSpawn": {
-      "name": "A Ramp - CT Spawn",
-      "needDuckPeek": true,
-      "minDMG": 100,
+    "CTMiddletoShort": {
+      "name": "CT Middle - Short",
+      "needDuckPeek": false,
+      "minDMG": 10,
       "oneway": "",
-      "gun": "ssg08",
-      "pos1": { "x": 1579.69, "y": 2561.37, "z": 70.53 },
-      "pos2": { "x": 380.43, "y": 2396.00, "z": -119.97 }
+      "gun": "r8",
+      "pos1": { "x": -609.08, "y": 2436, "z": -89.82 },
+      "pos2": { "x": 273.09, "y": 1723.23, "z": 70.95 }
+    },
+    "CTMiddletoShort1": {
+      "name": "CT Middle - Short",
+      "needDuckPeek": false,
+      "minDMG": 15,
+      "oneway": "",
+      "gun": "r8",
+      "pos1": { "x": -533.40, "y": 2335.25, "z": -110.09 },
+      "pos2": { "x": 273.03, "y": 1761.32, "z": 94.39 }
     }
   }
 }
