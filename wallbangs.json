@@ -506,5 +506,16 @@
       "pos1": { "x": -572.25, "y": 1822.64, "z": -118.72 },
       "pos2": { "x": -829.64, "y": 2305.14, "z": -91.20 }
     }
+  },
+  "de_inferno": {
+    "MiddletoBombsite": {
+      "name": "Middle - Bomb",
+      "needDuckPeek": false,
+      "minDMG": 20,
+      "oneway": "pos1",
+      "gun": "ssg08",
+      "pos1": { "x": 1298.81, "y": 800.39, "z": 141.92 },
+      "pos2": { "x": 2035.58, "y": 417.88, "z": 220.03 }
+    }
   }
 }
