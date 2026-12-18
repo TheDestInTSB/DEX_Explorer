@@ -509,13 +509,22 @@
   },
   "de_inferno": {
     "MiddletoBombsite": {
-      "name": "Middle - Bomb",
+      "name": "Middle - Bombsite",
       "needDuckPeek": false,
       "minDMG": 20,
       "oneway": "pos1",
       "gun": "ssg08",
       "pos1": { "x": 1298.81, "y": 800.39, "z": 141.92 },
       "pos2": { "x": 2035.58, "y": 417.88, "z": 220.03 }
+    },
+    "LongtoBombsite": {
+      "name": "Long - Bombsite",
+      "needDuckPeek": false,
+      "minDMG": 20,
+      "oneway": "",
+      "gun": "ssg08",
+      "pos1": { "x": 1964.05, "y": 1026.75, "z": 168.46 },
+      "pos2": { "x": 1940.87, "y": 451.04, "z": 161.03 }
     }
   }
 }
