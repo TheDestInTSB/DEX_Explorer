@@ -526,6 +526,15 @@
       "pos1": { "x": 1977.09, "y": 1025.8, "z": 169.36 },
       "pos2": { "x": 1940.87, "y": 451.04, "z": 161.03 }
     },
+    "LongtoLibrary": {
+      "name": "Long - Library",
+      "needDuckPeek": false,
+      "minDMG": 20,
+      "oneway": "",
+      "gun": "r8",
+      "pos1": { "x": 2164.63, "y": 1175.62, "z": 176.74 },
+      "pos2": { "x": 2474.37, "y": 1418.26, "z": 157.71 }
+    },
     "ApartmentstoLong": {
       "name": "Apartments - Long",
       "needDuckPeek": false,
