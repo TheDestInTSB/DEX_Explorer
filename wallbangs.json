@@ -608,6 +608,51 @@
       "gun": "ssg08",
       "pos1": { "x": -1641.93, "y": -551.18, "z": 11488.03 },
       "pos2": { "x": -1058.29, "y": -102.12, "z": 11776.03 }
+    },
+    "MiddletoShort": {
+      "name": "Middle - Short",
+      "needDuckPeek": false,
+      "minDMG": 12,
+      "oneway": "",
+      "gun": "ssg08",
+      "pos1": { "x": -1462.82, "y": -474.39, "z": 11776.03 },
+      "pos2": { "x": -934.25, "y": -469.42, "z": 11777.03 }
+    },
+    "MiddletoShort": {
+      "name": "Middle - Short",
+      "needDuckPeek": false,
+      "minDMG": 100,
+      "oneway": "",
+      "gun": "r8",
+      "pos1": { "x": -1315.48, "y": -801.08, "z": 11776.03 },
+      "pos2": { "x": -912.6, "y": -615.08, "z": 11776.03 }
+    },
+    "ConnectortoMiddle": {
+      "name": "Connector - Middle",
+      "needDuckPeek": true,
+      "minDMG": 100,
+      "oneway": "pos1",
+      "gun": "r8",
+      "pos1": { "x": -1394.19, "y": -673.04, "z": 11839.03 },
+      "pos2": { "x": -1837.74, "y": -295.97, "z": 11799.03 }
+    },
+    "CTMidtoMiddle": {
+      "name": "CT Middle - Middle",
+      "needDuckPeek": true,
+      "minDMG": 60,
+      "oneway": "pos1",
+      "gun": "awp",
+      "pos1": { "x": -1097.85, "y": 123.89, "z": 11776.03 },
+      "pos2": { "x": -1565.03, "y": -407.24, "z": 11776.03 }
+    },
+    "ShorttoMiddle": {
+      "name": "Short - Middle",
+      "needDuckPeek": false,
+      "minDMG": 100,
+      "oneway": "",
+      "gun": "r8",
+      "pos1": { "x": -1897.27, "y": -374.34, "z": 11776.03 },
+      "pos2": { "x": -1165.97, "y": -742.03, "z": 11776.03 }
     }
   }
 }
