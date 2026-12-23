@@ -550,8 +550,26 @@
       "minDMG": 100,
       "oneway": "pos1",
       "gun": "r8",
-      "pos1": { "x": 1838.62, "y": 608.05, "z": 159.95 },
+      "pos1": { "x": 1819.03, "y": 608.04, "z": 159.92 },
       "pos2": { "x": 1957.21, "y": -201.32, "z": 256.03 }
+    },
+    "BombsitetoBalcony1": {
+      "name": "Bombsite - Balcony",
+      "needDuckPeek": false,
+      "minDMG": 30,
+      "oneway": "pos1",
+      "gun": "r8",
+      "pos1": { "x": 1890.61, "y": 451.03, "z": 159.99 },
+      "pos2": { "x": 1957.21, "y": -201.32, "z": 256.03 }
+    },
+    "LibrarytoBalcony": {
+      "name": "Library - Balcony",
+      "needDuckPeek": false,
+      "minDMG": 35,
+      "oneway": "",
+      "gun": "awp",
+      "pos1": { "x": 2546.06, "y": 1149.16, "z": 158.23 },
+      "pos2": { "x": 1961.21, "y": -212.63, "z": 256.03 }
     }
   }
 }
