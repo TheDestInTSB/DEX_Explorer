@@ -562,7 +562,7 @@
       "pos1": { "x": 1890.61, "y": 451.03, "z": 159.99 },
       "pos2": { "x": 1957.21, "y": -201.32, "z": 256.03 }
     },
-    "LibrarytoBalcony": {
+    "LibrarytoBalcony2": {
       "name": "Library - Balcony",
       "needDuckPeek": false,
       "minDMG": 35,
@@ -570,6 +570,15 @@
       "gun": "awp",
       "pos1": { "x": 2546.06, "y": 1149.16, "z": 158.23 },
       "pos2": { "x": 1961.21, "y": -212.63, "z": 256.03 }
+    },
+    "LibrarytoBalcony3": {
+      "name": "Library - Balcony",
+      "needDuckPeek": false,
+      "minDMG": 20,
+      "oneway": "pos1",
+      "gun": "r8",
+      "pos1": { "x": 2451.2, "y": 1336.95, "z": 160.03 },
+      "pos2": { "x": 1952.13, "y": -184.03, "z": 256.03 }
     }
   }
 }
