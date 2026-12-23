@@ -543,6 +543,15 @@
       "gun": "r8",
       "pos1": { "x": 1238.43, "y": 87.7, "z": 256.03 },
       "pos2": { "x": 1952.04, "y": 105.25, "z": 130.72 }
+    },
+    "BombsitetoBalcony": {
+      "name": "Bombsite - Balcony",
+      "needDuckPeek": true,
+      "minDMG": 100,
+      "oneway": "pos1",
+      "gun": "r8",
+      "pos1": { "x": 1838.62, "y": 608.05, "z": 159.95 },
+      "pos2": { "x": 1957.21, "y": -201.32, "z": 256.03 }
     }
   }
 }
