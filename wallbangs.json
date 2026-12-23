@@ -522,9 +522,18 @@
       "needDuckPeek": false,
       "minDMG": 20,
       "oneway": "",
-      "gun": "ssg08",
-      "pos1": { "x": 1964.05, "y": 1026.75, "z": 168.46 },
+      "gun": "r8",
+      "pos1": { "x": 1977.09, "y": 1025.8, "z": 169.36 },
       "pos2": { "x": 1940.87, "y": 451.04, "z": 161.03 }
+    },
+    "ApartmentstoLong": {
+      "name": "Apartments - Long",
+      "needDuckPeek": false,
+      "minDMG": 100,
+      "oneway": "",
+      "gun": "r8",
+      "pos1": { "x": 1238.43, "y": 87.7, "z": 256.03 },
+      "pos2": { "x": 1952.04, "y": 105.25, "z": 130.72 }
     }
   }
 }
